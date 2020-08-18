@@ -1,5 +1,3 @@
-Welcome to the dixit.plus wiki!
-
 to do list
 
 Multilingue
